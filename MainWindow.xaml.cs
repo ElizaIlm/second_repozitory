@@ -24,5 +24,23 @@ namespace first_pr
         {
             InitializeComponent();
         }
+
+        private void bb_click(object sender, RoutedEventArgs e)
+        {
+          
+            double x = double.Parse(textbox1.Text);
+            double y = double.Parse(textbpx2.Text);
+            double resul = Calculate(x, y);
+            label.Content = resul;
+        }
+        private double Calculate(double x, double y) 
+        {
+
+            double resuid = 1 + 1 / Math.Pow(x, 2);
+            double rex = Math.Pow(resuid, x);
+            double secont = 12 * Math.Pow(x, 2) * y;
+            return rex - secont;
+        
+        }
     }
 }

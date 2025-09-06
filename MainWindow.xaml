@@ -5,8 +5,15 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:first_pr"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        
+        Title="MainWindow" Height="450" Width="500">
+    <Grid Background="Red">
+        <StackPanel>
+            <Label Content="введите переменную х"/>
+            <TextBox TextWrapping="Wrap" x:Name="textbox1" Width="120"/>
+            <Label Content="введите переменную у"/>
+            <TextBox TextWrapping="Wrap" x:Name="textbpx2" Width="120"/>
+            <Button Content="выввести" Click="bb_click"/>
+            <Label x:Name="label" Content="Результат:"/>
+        </StackPanel>
     </Grid>
 </Window>
